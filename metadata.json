@@ -1,0 +1,8 @@
+{
+  "name": "Lexicon Java Collections Library",
+  "description": "Level 2 Java Library Management System using Map, Set, and sorted List generic repositories with strict input validation, JUnit 5 tests, and an interactive workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
